@@ -1,7 +1,7 @@
+
 # AI-Powered Quiz Generator
 
 A web application built with Streamlit and powered by the Google Gemini 2.5 Pro API that generates personalized quizzes from a given text. This project serves as an interactive learning assistant, allowing users to study a topic and then test their knowledge with AI-generated questions.
-
 
 ## 🚀 Features
 
@@ -20,6 +20,25 @@ A web application built with Streamlit and powered by the Google Gemini 2.5 Pro 
     * `streamlit` - For building the web application interface.
     * `google-generativeai` - The official Python client for the Gemini API.
     * `torch` - A foundational machine learning library (required by Streamlit).
+
+# Videos
+
+
+https://github.com/user-attachments/assets/ecd232bf-e38e-4b37-9253-8a2cf02ff7a6
+
+
+
+https://github.com/user-attachments/assets/1023b949-09d3-4027-8fb6-80becde56a3a
+
+
+
+https://github.com/user-attachments/assets/31ded1dc-1ae9-4c06-bfe7-b44ed525fff3
+
+
+
+https://github.com/user-attachments/assets/8097a5a9-18fb-4131-af93-f54e563858a5
+
+
 
 ## ⚙️ Setup and Installation
 
